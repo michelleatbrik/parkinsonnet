@@ -1,7 +1,7 @@
 {% set menuItems = menu.menuItems.all() %}
 
-<header x-data="mobileMenu" class="lg:mb-96 ">
-    <div class=" bg-white h-96 flex justify-between w-full items-center fixed top-0 z-[1300] border border-black/15">
+<header x-data="mobileMenu" class="mb-96">
+    <div class=" bg-white h-96 flex justify-between w-full items-center fixed top-0 z-1300 border border-black/15">
         <div class="container py-0 flex items-center justify-between">
 
             {# Logo #}
@@ -31,6 +31,11 @@
                             </li>
                         {% endif %}
                     {% endfor %}
+                    {% include "_components/atoms/button/button.twig" with {
+                        url: "/contact",
+                        text: "Contact",
+                        theme: 'primary',
+                    } only %}
                 </ul>
             </nav>
 

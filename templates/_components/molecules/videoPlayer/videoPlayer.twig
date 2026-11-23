@@ -20,7 +20,7 @@
         x-bind:controls="isPlaying && {{ controls ? 'true' : 'false' }}"
         playsinline
         preload="metadata"
-        class="block w-full aspect-video object-cover"
+        class="block w-full aspect-[77-50] object-cover"
         @play="isPlaying = true"
         @pause="isPlaying = false"
         @ended="isPlaying = false"
