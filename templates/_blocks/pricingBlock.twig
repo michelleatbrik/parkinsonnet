@@ -1,0 +1,41 @@
+{% import '_macros/retcon.twig' as retcon %}
+
+<section class="bg-primary/10">
+    <div class="container">
+        <div class="w-full mx-auto max-w-5xl flex flex-col gap-48">
+
+            <div class="text flex flex-col gap-24">
+                {% if block.preHeading|length %}
+                    <div class="uppercase text-20/120 font-bold text-primary">
+                        {{ block.preHeading }}
+                    </div>
+                {% endif %}
+
+                {% include "_components/atoms/heading/heading.twig" with {
+                    htmlTag: "h2",
+                    text: block.title,
+                    size: "medium",
+                } %}
+
+                {% if block.intro|length %}
+                    {{ retcon.default(block.intro) }}
+                {% endif %}
+            </div>
+
+            <dl class="flex flex-col gap-24 lg:gap-32">
+                {% for pricingItem in block.pricing.all() %}
+                    <div class="flex items-baseline justify-between gap-24">
+                        <dt class="lg:text-22/180 font-bold text-18/180 min-w-0">
+                            {{ pricingItem.pricingTitle }}
+                        </dt>
+
+                        <dd class="text-18/180 lg:text-22/180 font-semibold text-primary shrink-0 whitespace-nowrap tabular-nums text-right">
+                            {{ pricingItem.pricing|currency('EUR') }}
+                        </dd>
+                    </div>
+                {% endfor %}
+            </dl>
+
+        </div>
+    </div>
+</section>

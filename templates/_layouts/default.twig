@@ -47,9 +47,7 @@
                     {% block html %}
                     {% endblock %}
 
-                    {% if craft.app.env == 'dev' %}
-                        <datastar-inspector />
-                    {% endif %}
+                    {% include "_partials/footer/footer.twig" %}
                 </main>
 
                 {% block offcanvas %}

@@ -1,7 +1,9 @@
-<section class="container">
-    <div class="mx-auto lg:w-1/2">
-        {% include '_blocks/chunksHandler.twig' with {
-            editorContent: block.body
-        } %}
+{% import '_macros/retcon.twig' as retcon %}
+
+{% if block.text|length %}
+<section class="container max-w-5xl">
+    <div class="">
+        {{ retcon.default(block.text) }}
     </div>
 </section>
+{% endif %}

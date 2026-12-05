@@ -33,9 +33,10 @@ export default function swiper() {
 		switch (sliderData.type) {
 			case 'images':
 				typeOptions = {
-					spaceBetween: 0,
+					spaceBetween: 24,
 					slidesPerView: 1,
 					loop: true,
+					centeredSlides: true,
 				};
 				break;
 			case 'videos':

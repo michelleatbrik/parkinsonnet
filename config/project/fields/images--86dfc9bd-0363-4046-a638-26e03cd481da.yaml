@@ -1,7 +1,7 @@
 columnSuffix: null
 handle: images
 instructions: null
-name: 'Afbeelding (meerdere)'
+name: 'Afbeelding (meerdere mogelijk)'
 searchable: true
 settings:
   allowSelfRelations: false
@@ -32,6 +32,8 @@ settings:
   targetSiteId: null
   validateRelatedElements: false
   viewMode: thumbs
+tip: null
 translationKeyFormat: null
 translationMethod: site
 type: craft\fields\Assets
+warning: null

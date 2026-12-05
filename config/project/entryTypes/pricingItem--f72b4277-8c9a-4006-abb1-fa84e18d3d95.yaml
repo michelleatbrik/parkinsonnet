@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  fda4ad03-b935-4a06-a5e7-34d648b89366:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-11-23T20:34:55+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c798cdf5-723e-4cdc-8ac1-6c527b1a14a6 # Bovenkop
+            handle: pricingTitle
+            instructions: null
+            label: Titel
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 40fb2de7-7a2c-4768-9bce-377f7fa3b45c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-05T15:33:15+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e615e92e-b559-4e0e-925a-84fc528d56e7 # Bedrag
+            handle: pricing
+            instructions: null
+            label: null
+            oldFieldUid: e615e92e-b559-4e0e-925a-84fc528d56e7 # Bedrag
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 76fe930b-97a2-4151-b670-a0ec0a351a73
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhoud
+        uid: ad13a949-df3f-40d8-b733-9035855d04c4
+        userCondition: null
+    thumbFieldKey: null
+handle: pricingItem
+hasTitleField: false
+icon: null
+name: 'Tarief item'
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -2,7 +2,17 @@
 
 {% block html %}
 
-    {{entry.title}}
+    {% if entry.singleImage|length %}
+        {% include "_partials/header/textWithMedia.twig" with {
+            title: entry.title,
+            intro: entry.body,
+        } %}
+    {% else %}
+        {% include "_partials/header/default.twig" with {
+            title: entry.title,
+            intro: entry.body,
+        } %}
+    {% endif %}
 
     {% include '_components/blocks.twig' with {
         blocks: entry.blocks

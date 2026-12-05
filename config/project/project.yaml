@@ -1,4 +1,4 @@
-dateModified: 1795468907
+dateModified: 1796487701
 elementSources:
   craft\elements\Entry:
     -
@@ -124,8 +124,10 @@ fs:
     url: $ASSETS_URL
 meta:
   __names__:
+    0da6ad19-1c74-4f8e-9e6e-c139ae2ab8cf: Tekst # Tekst
     1bf7f973-b634-4c7e-adbc-e71f1a4c70f8: Artikelen # Artikelen
     1e5a08ca-e3d9-4628-bf62-9e267c28fd11: Images # Images
+    03dd3739-b33a-4f1d-88c2-e5e2308caef7: Tarieven # Tarieven
     4f08eaca-189d-42fc-9987-cbed19663296: 'Maximaal aantal berichten' # Maximaal aantal berichten
     4f69e3ac-43b6-46cc-acad-80ce9804fd2a: Homepage # Homepage
     5b32607c-44dd-4704-93ab-43b9b6098b44: Kaarten # Kaarten
@@ -141,7 +143,8 @@ meta:
     43b1f0b5-3f24-4e54-b92c-a82123d988c2: 'Accordion item' # Accordion item
     057c8c38-dc14-4f4f-8bc8-14a7232d3905: 'Gedeeld blok' # Gedeeld blok
     61dcf7c4-2790-4da9-a604-8258e7728ad0: Buttons # Buttons
-    86dfc9bd-0363-4046-a638-26e03cd481da: 'Afbeelding (meerdere)' # Afbeelding (meerdere)
+    81d26940-2d4f-4941-a545-6e77a156e433: Tarief # Tarief
+    86dfc9bd-0363-4046-a638-26e03cd481da: 'Afbeelding (meerdere mogelijk)' # Afbeelding (meerdere mogelijk)
     87add8ee-18cc-4272-8a4c-4fd06d16ec25: "Pagina's" # Pagina's
     93f18740-c2f0-4e41-886e-b092eb38e71f: Layout # Layout
     132fd44a-075e-4b36-a399-5270c429abdd: 'Artikel Type' # Artikel Type
@@ -175,22 +178,20 @@ meta:
     d602da2a-239f-4f18-93fd-8047af89cdd0: Kop # Kop
     d52247de-f951-467f-823c-4808b53741ca: 'Gedeeld blok' # Gedeeld blok
     db6df807-fdb5-4bef-a3f5-2ebb6800c0bd: Artikelen # Artikelen
+    e615e92e-b559-4e0e-925a-84fc528d56e7: Bedrag # Bedrag
     e325439d-f974-4c27-a2d9-2fe44cce12bb: Quote # Quote
     ea1d1d9d-cf47-49b6-b446-f180827ab5d2: Kaarten # Kaarten
     ec0547b4-89af-43de-a95e-02e522e2d6c0: 'Menu items' # Menu items
     edd82513-9dec-4df9-a2a1-300da844a91f: 'Parkinson trainingscentrum' # Parkinson trainingscentrum
     f9a50eaa-e4c7-4211-bfda-4797859199e9: 'Gedeelde content blokken' # Gedeelde content blokken
+    f72b4277-8c9a-4006-abb1-fa84e18d3d95: 'Tarief item' # Tarief item
     f659e4e5-e885-4efe-918b-f9ea22bef550: 'Afbeelding (enkel)' # Afbeelding (enkel)
     fb5e5fee-9f71-47e8-8603-f29ece432c4b: Accordion # Accordion
 plugins:
-  aws-s3:
-    edition: standard
-    enabled: true
-    schemaVersion: '2.0'
   ckeditor:
     edition: standard
     enabled: true
-    schemaVersion: 5.0.0.1
+    schemaVersion: 5.6.0.0
   colour-swatches:
     edition: standard
     enabled: true
@@ -210,7 +211,7 @@ plugins:
   knock-knock:
     edition: standard
     enabled: true
-    schemaVersion: 1.1.1
+    schemaVersion: 1.1.3
   minify:
     edition: standard
     enabled: true
@@ -227,11 +228,6 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
-  seomatic:
-    edition: standard
-    enabled: true
-    licenseKey: 218WSFLLTRNDCBETFJPC9TIA
-    schemaVersion: 3.0.13
   video-utils:
     edition: standard
     enabled: true
