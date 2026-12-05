@@ -1,4 +1,4 @@
-dateModified: 1796487701
+dateModified: 1796488368
 elementSources:
   craft\elements\Entry:
     -
@@ -200,6 +200,10 @@ plugins:
     edition: standard
     enabled: true
     schemaVersion: 1.0.0
+  freeform:
+    edition: express
+    enabled: true
+    schemaVersion: 5.19.4
   imager-x-video-adapter:
     edition: standard
     enabled: true

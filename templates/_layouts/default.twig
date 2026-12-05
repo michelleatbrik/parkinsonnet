@@ -47,6 +47,25 @@
                     {% block html %}
                     {% endblock %}
 
+                    <div class="freeform container max-w-5xl">
+                        {{ freeform.form('contact').render({
+                            attributes: {
+                                row: {
+                                    class: 'form-row'
+                                }
+                            },
+                            fields: {
+                                '@global': {
+                                    attributes: {
+                                        container: {
+                                            class: 'form-col'
+                                        }
+                                    }
+                                }
+                            }
+                        }) }}
+                    </div>
+
                     {% include "_partials/footer/footer.twig" %}
                 </main>
 

@@ -18,6 +18,7 @@
 		"nystudio107/craft-minify": "^5.0",
 		"nystudio107/craft-retour": "^5.0.14",
 		"nystudio107/craft-vite": "^5.0.2",
+		"solspace/craft-freeform": "^5.19.4",
 		"spacecatninja/imager-x": "^6.0",
 		"spacecatninja/imager-x-gumlet-transformer": "^1.0",
 		"spacecatninja/imager-x-power-pack": "^1.1.2",
